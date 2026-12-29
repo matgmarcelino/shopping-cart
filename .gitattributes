@@ -1,0 +1,2 @@
+# Leave CSS out of GitHub's language stats, so the repo is labeled JavaScript.
+*.css linguist-detectable=false
